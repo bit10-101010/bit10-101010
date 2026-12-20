@@ -4,7 +4,7 @@
 
 | Rank | User | Commits |
 |------|------|--------|
-| 1 | @actions-user | 5262 |
+| 1 | @actions-user | 5283 |
 | 2 | @niklasf | 3631 |
 | 3 | @mcostalba | 3369 |
 | 4 | @Disservin | 1487 |
@@ -120,7 +120,7 @@
 | 114 | @zardav | 3 |
 | 115 | @MrBrain295 | 3 |
 | 116 | @mjip | 3 |
-| 117 | @breaddoctorestatebirth | 3 |
+| 117 | @lactozaa | 3 |
 | 118 | @sitiom | 3 |
 | 119 | @ahupowerdns | 3 |
 | 120 | @drobilla | 3 |
